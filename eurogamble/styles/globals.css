@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@plugin '../hero.ts';
+
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --font-sans: "font", sans-serif;
+    --font-mono: "monospace", monospace;
+}
+
+:root {
+    color-scheme: dark;
+}
+
+html {
+    background:
+        radial-gradient(circle at top left, rgba(24, 213, 255, 0.14), transparent 28%),
+        radial-gradient(circle at top right, rgba(255, 10, 154, 0.1), transparent 24%),
+        linear-gradient(180deg, #07112b 0%, #04091d 55%, #030617 100%);
+    min-height: 100%;
+}
+
+body {
+    background:
+        radial-gradient(circle at 18% 10%, rgba(24, 213, 255, 0.08), transparent 22%),
+        radial-gradient(circle at 80% 0%, rgba(255, 10, 154, 0.08), transparent 18%),
+        linear-gradient(180deg, #07112b 0%, #04091d 55%, #030617 100%);
+    color: #f3f7ff;
+    min-height: 100vh;
+}
+
+::selection {
+    background: rgba(24, 213, 255, 0.3);
+    color: #f8fbff;
+}
